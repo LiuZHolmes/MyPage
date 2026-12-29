@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>怪盗论坛 · PHAN-SITE | JOKER 的秘密基地</title>
+  <meta name="description" content="心之怪盗团的秘密基地——Persona 5 风格的怪盗论坛个人主页。贴出你的预告状、求助或闲聊，Take your heart!">
+  <meta name="theme-color" content="#0c0b0b">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+SC:wght@400;500;700;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="怪盗论坛首页">
+        <svg class="brand-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.2 5.7 20.9l1.5-7.1L1.8 8.9l7.2-.8z" fill="currentColor"/></svg>
+        <span class="brand-en">PHAN-SITE</span>
+        <span class="brand-cn">怪盗论坛</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#board" data-action="view-all">留言板</a>
+        <button type="button" data-action="view-announce">公告</button>
+      </nav>
+      <div class="topbar-right">
+        <span class="online"><i aria-hidden="true"></i>JOKER 在线</span>
+        <button type="button" class="btn btn-primary btn-sm" data-action="open-composer" data-category="calling"><span>＋ 发布新帖</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span class="tk-en">TAKE YOUR HEART</span><span class="tk-star">★</span>
+          <span class="tk-cn">向扭曲的大人宣战</span><span class="tk-star">★</span>
+          <span class="tk-en">PHANTOM THIEVES</span><span class="tk-star">★</span>
+          <span class="tk-cn">怪盗论坛 · 留言板</span><span class="tk-star">★</span>
+          <span class="tk-en">CALLING CARD</span><span class="tk-star">★</span>
+          <span class="tk-cn">留下你的真心话</span><span class="tk-star">★</span>
+        </div>
+        <div class="ticker-group">
+          <span class="tk-en">TAKE YOUR HEART</span><span class="tk-star">★</span>
+          <span class="tk-cn">向扭曲的大人宣战</span><span class="tk-star">★</span>
+          <span class="tk-en">PHANTOM THIEVES</span><span class="tk-star">★</span>
+          <span class="tk-cn">怪盗论坛 · 留言板</span><span class="tk-star">★</span>
+          <span class="tk-en">CALLING CARD</span><span class="tk-star">★</span>
+          <span class="tk-cn">留下你的真心话</span><span class="tk-star">★</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-star" aria-hidden="true">★</span> 心之怪盗团 · 秘密基地</p>
+          <h1 class="hero-title" id="heroTitle" aria-label="怪盗论坛">
+            <span class="cut cut-a" aria-hidden="true">怪</span>
+            <span class="cut cut-b" aria-hidden="true">盗</span>
+            <span class="cut cut-c" aria-hidden="true">论</span>
+            <span class="cut cut-d" aria-hidden="true">坛</span>
+          </h1>
+          <p class="hero-en" aria-hidden="true"><span>PHANTOM</span> THIEVES <span>FORUM</span></p>
+          <p class="hero-sub">这里是心之怪盗团的秘密基地。贴出你的预告状、发出求助，或者只是随便聊聊——让扭曲的大人听见我们的声音。</p>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary" data-action="open-composer" data-category="calling"><span>★ 写下预告状</span></button>
+            <button type="button" class="btn btn-ghost-light" data-action="view-announce"><span>查看公告 →</span></button>
+          </div>
+          <p class="hero-note">纯前端 · 无需登录 · 留言只保存在你的浏览器里</p>
+        </div>
+
+        <div class="hero-stage">
+          <div class="burst" aria-hidden="true"></div>
+          <div class="burst-copy" aria-hidden="true">
+            <span class="burst-kicker">★ 心之怪盗团 · 预告 ★</span>
+            <strong>TAKE<br>YOUR<br>HEART</strong>
+            <span class="burst-foot">PHANTOM THIEVES</span>
+          </div>
+          <button type="button" class="calling-card" data-action="open-composer" data-category="calling" aria-label="点击写下你的预告状">
+            <span class="cc-head"><span>予告状</span><span class="cc-head-en">CALLING CARD</span></span>
+            <span class="cc-line"><b>致：</b>屏幕前这位怪盗</span>
+            <span class="cc-body">你心里的那句真心话，<br>我们今晚就来收下。</span>
+            <span class="cc-foot">
+              <span>心之怪盗团<br><small>PHANTOM THIEVES</small></span>
+              <span class="cc-seal" aria-hidden="true">怪盗<br>认证</span>
+            </span>
+          </button>
+          <span class="sticker sticker-tr" aria-hidden="true">★ NO.01 · 点击写预告</span>
+          <span class="sticker sticker-br" aria-hidden="true">JOKER</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="board" id="board" aria-labelledby="boardTitle">
+      <div class="wrap">
+        <div class="board-head">
+          <div>
+            <p class="section-kicker">MESSAGE BOARD / 留言板</p>
+            <h2 class="section-title" id="boardTitle">怪盗<span>留言板</span></h2>
+          </div>
+          <button type="button" class="btn btn-primary" data-action="open-composer" data-category="calling"><span>＋ 发布新帖</span></button>
+        </div>
+
+        <div class="filters" role="group" aria-label="按分类筛选帖子">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true"><span>全部</span><span class="num">0</span></button>
+          <button type="button" class="filter-btn" data-filter="announce" aria-pressed="false"><span>公告</span><span class="num">0</span></button>
+          <button type="button" class="filter-btn" data-filter="calling" aria-pressed="false"><span>预告状</span><span class="num">0</span></button>
+          <button type="button" class="filter-btn" data-filter="request" aria-pressed="false"><span>求助</span><span class="num">0</span></button>
+          <button type="button" class="filter-btn" data-filter="chat" aria-pressed="false"><span>闲聊</span><span class="num">0</span></button>
+        </div>
+
+        <div class="board-layout">
+          <div class="threads" id="threadList" aria-live="polite"></div>
+
+          <aside class="sidebar" aria-label="论坛信息">
+            <section class="side-card stats-card">
+              <div class="side-title"><h3>怪盗统计</h3><span>STATUS</span></div>
+              <div class="stats-grid">
+                <div class="stat"><span class="stat-num" id="statPosts">0</span><span class="stat-label"><b>帖子</b> POSTS</span></div>
+                <div class="stat"><span class="stat-num" id="statReplies">0</span><span class="stat-label"><b>回复</b> REPLIES</span></div>
+                <div class="stat"><span class="stat-num" id="statViews">0</span><span class="stat-label"><b>浏览</b> VIEWS</span></div>
+                <div class="stat stat-online"><span class="stat-num" id="statOnline">1</span><span class="stat-label"><b>在线</b> ONLINE</span></div>
+              </div>
+            </section>
+
+            <section class="side-card paper rules-card">
+              <div class="side-title"><h3>怪盗守则</h3><span>RULES</span></div>
+              <ol class="rules">
+                <li><span class="rule-num">01</span><span>友善发言，不攻击其他怪盗。</span></li>
+                <li><span class="rule-num">02</span><span>留言只保存在你的浏览器，换设备不会同步。</span></li>
+                <li><span class="rule-num">03</span><span>请勿留下真实姓名、住址等隐私。</span></li>
+                <li><span class="rule-num">04</span><span>遇到扭曲的大人？那就贴一张预告状。</span></li>
+                <li><span class="rule-num">05</span><span>Take your heart. ★</span></li>
+              </ol>
+            </section>
+
+            <section class="side-card admin-card">
+              <span class="avatar avatar-red avatar-lg" aria-hidden="true">★</span>
+              <div class="admin-info">
+                <p class="admin-name">JOKER <span class="badge-admin">站长</span></p>
+                <p class="admin-bio">心之怪盗团团长，这个秘密基地的看守人。</p>
+                <a class="admin-link" href="https://github.com/LiuZHolmes" target="_blank" rel="noopener noreferrer">GitHub @LiuZHolmes →</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">PHAN-SITE<span> / </span>怪盗论坛</span>
+      <span>© <span id="year">2026</span> JOKER · 粉丝向个人主页，与 ATLUS / SEGA 无关</span>
+      <span class="footer-take">TAKE YOUR HEART ★</span>
+    </div>
+  </footer>
+
+  <dialog class="modal thread-modal" id="threadDialog" aria-label="帖子详情">
+    <div class="modal-panel" id="threadPanel"></div>
+  </dialog>
+
+  <dialog class="modal compose-modal" id="postDialog" aria-labelledby="composerTitle">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <p class="modal-kicker">NEW THREAD / 新帖</p>
+        <h2 class="modal-title" id="composerTitle">发布新帖</h2>
+        <button type="button" class="modal-close" data-action="close-composer" aria-label="关闭发布窗口">×</button>
+      </div>
+      <form id="postForm" class="modal-body">
+        <div class="field" role="radiogroup" aria-labelledby="catLabel">
+          <span class="field-label" id="catLabel">选择分类 <span class="opt">CATEGORY</span></span>
+          <div class="cat-picks">
+            <label class="cat-pick"><input type="radio" name="category" value="calling" checked><span class="chip chip-calling">预告状</span></label>
+            <label class="cat-pick"><input type="radio" name="category" value="request"><span class="chip chip-request">求助</span></label>
+            <label class="cat-pick"><input type="radio" name="category" value="chat"><span class="chip chip-chat">闲聊</span></label>
+          </div>
+        </div>
+        <div class="field">
+          <label for="postAuthor">怪盗代号 <span class="opt">可不填，默认「无名怪盗」</span></label>
+          <input class="input" id="postAuthor" name="author" type="text" maxlength="16" autocomplete="off" placeholder="无名怪盗">
+        </div>
+        <div class="field">
+          <label for="postTitle">标题 <span class="req">*</span></label>
+          <input class="input" id="postTitle" name="title" type="text" maxlength="40" required autocomplete="off" placeholder="一句话写下你的心声…">
+        </div>
+        <div class="field">
+          <div class="label-row">
+            <label for="postContent">内容 <span class="req">*</span></label>
+            <span class="char-count"><span id="postCount">0</span> / 600</span>
+          </div>
+          <textarea class="textarea" id="postContent" name="content" rows="5" maxlength="600" required placeholder="写下你的预告状、请求或者想说的话…"></textarea>
+        </div>
+        <p class="form-hint">提示：留言保存在你的浏览器本地，不会上传到服务器，也请勿填写真实隐私。</p>
+        <div class="form-actions">
+          <button type="button" class="btn btn-ghost-dark" data-action="close-composer"><span>取消</span></button>
+          <button type="submit" class="btn btn-red"><span>★ 贴出留言</span></button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
